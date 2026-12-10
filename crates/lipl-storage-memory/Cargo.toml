@@ -10,8 +10,8 @@ version.workspace = true
 
 [dependencies]
 lipl-core = { version = "0.6", path = "../lipl-core" }
-thiserror = "2.0.12"
+thiserror = "2.0.21"
 lipl-sample-data = { version = "0.6", path = "../lipl-sample-data" }
 
 [dev-dependencies]
-tokio = { version = "1.46.1", features = ["rt", "macros"] }
+tokio = { version = "1.54.1", features = ["rt", "macros"] }

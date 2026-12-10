@@ -10,11 +10,11 @@ version.workspace = true
 
 [dependencies]
 bb8-postgres = "0.9.0"
-futures-util = "0.3.31"
+futures-util = "0.3.34"
 lipl-core = { version = "0.6", path = "../lipl-core" }
-pin-project = "1.1"
-serde = { version = "1.0.219", features = ["derive"] }
-thiserror = "2.0.12"
+pin-project = "1.2"
+serde = { version = "1.0.230", features = ["derive"] }
+thiserror = "2.0.21"
 tokio = "1"
-tokio-postgres = { version = "0.7.13", features = ["with-uuid-1"] }
-tracing = "0.1.41"
+tokio-postgres = { version = "0.7.19", features = ["with-uuid-1"] }
+tracing = "0.1.44"

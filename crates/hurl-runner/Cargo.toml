@@ -8,5 +8,5 @@ repository.workspace = true
 version.workspace = true
 
 [dependencies]
-hurl = "8.0"
-hurl_core = "8.0"
+hurl = "8.1"
+hurl_core = "8.1"

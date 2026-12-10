@@ -11,9 +11,9 @@ version.workspace = true
 [dependencies]
 lipl-core = { version = "0.6", path = "../lipl-core" }
 bb8-redis = "0.26.0"
-futures-util = "0.3.31"
-tokio = "1.46.1"
+futures-util = "0.3.34"
+tokio = "1.54.1"
 
 [dev-dependencies]
-tokio = { version = "1.46.1", features = ["rt", "rt-multi-thread", "macros"] }
-tracing-subscriber = "0.3.19"
+tokio = { version = "1.54.1", features = ["rt", "rt-multi-thread", "macros"] }
+tracing-subscriber = "0.3.23"
